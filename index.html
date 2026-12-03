@@ -1135,7 +1135,7 @@
               <div class="card">
                 <div class="card-body">
                   <div class="row align-items-center">
-                    <div class="col-md-8">
+                    <div class="col-md-6">
                       <h4 class="card-title">Pokémon Light League</h4>
                       <p class="card-text">
                         🎮 A Pokémon <strong>fan game</strong> my beloved cousin <a href="https://alfonsocavallo.github.io" target="_blank" rel="noopener">Alfonso Cavallo</a> and I have been tinkering on for a while&mdash;essentially the biography of our shared childhood, rendered as a Pokémon game. Built on top of <strong>Pokémon Essentials</strong>. Strictly non-commercial. All Pokémon copyrights belong to <strong>The Pokémon Company</strong>.
@@ -1144,9 +1144,18 @@
                         <li class="list-inline-item"><a href="https://github.com/StefanoLambiase/pokemon-light-league" target="_blank"><em class="fab fa-github"></em></a></li>
                       </ul>
                     </div>
-                    <div class="col-md-4 text-center mt-3 mt-md-0">
-                      <img src="assets/images/pokemon-light-league-art.jpg" class="img-fluid rounded" alt="Hand-drawn artwork of Stefano facing Dialga, by Alfonso Cavallo">
-                      <small class="text-muted d-block mt-2">Artwork by Alfonso&mdash;the art department of this operation.</small>
+                    <div class="col-md-6 mt-3 mt-md-0">
+                      <!-- two artworks side by side: the flex-grow values follow the aspect ratios (1280x1280 and 1015x1280), so both images get the same height -->
+                      <div class="d-flex gap-2 text-center">
+                        <figure class="mb-0" style="flex: 1000 1 0; min-width: 0;">
+                          <a href="assets/images/pokemon-light-league-art.jpg" target="_blank" rel="noopener"><img src="assets/images/pokemon-light-league-art.jpg" class="img-fluid rounded" alt="Hand-drawn artwork of Stefano facing Dialga, by Alfonso Cavallo"></a>
+                          <figcaption class="small text-muted mt-2">Artwork by Alfonso&mdash;the art department of this operation.</figcaption>
+                        </figure>
+                        <figure class="mb-0" style="flex: 793 1 0; min-width: 0;">
+                          <a href="assets/images/pokemon-light-league-invincible-art.jpg" target="_blank" rel="noopener"><img src="assets/images/pokemon-light-league-invincible-art.jpg" class="img-fluid rounded" alt="Comic-style artwork for Pokémon Light League by Alfonso Cavallo: five characters, the one in front in a fur-collared red coat holding a Poké Ball"></a>
+                          <figcaption class="small text-muted mt-2">Artwork by Alfonso, inspired by a panel of <em>Invincible</em>.</figcaption>
+                        </figure>
+                      </div>
                     </div>
                   </div>
                 </div>
