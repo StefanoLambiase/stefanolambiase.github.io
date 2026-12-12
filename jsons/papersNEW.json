@@ -4,7 +4,7 @@
   "dblp": "https://dblp.org/pid/274/3963",
   "google_scholar": "https://scholar.google.com/citations?user=2fHPEdkAAAAJ",
   "source": "DBLP (https://dblp.org/pid/274/3963), retrieved 2026-04-24; refreshed 2026-07-07",
-  "note": "Includes journal articles (j), conference/workshop papers (c), and selected arXiv preprints (p). DOIs cross-checked against DBLP and Crossref. Last refresh 2026-07-07. Preprints and to-appear entries checked against Crossref, DataCite and arXiv on 2026-10-26; six 2026 papers added from Crossref on the same day.",
+  "note": "Includes journal articles (j), conference/workshop papers (c), and selected arXiv preprints (p). DOIs cross-checked against DBLP and Crossref. Last refresh 2026-07-07. Preprints and to-appear entries checked against Crossref, DataCite and arXiv on 2026-10-26; six 2026 papers added from Crossref on the same day. CoG 2026 DOI added from Crossref on 2026-12-12.",
   "publications": [
     {
       "dblp_key": null,
@@ -52,15 +52,16 @@
       "dblp_key": null,
       "type": "conference",
       "year": 2026,
-      "title": "\"We Must Be Better\": A Critical Vision for the Convergence of Software Engineering and Human-Computer Interaction in Generative AI-Driven Video Game Development.",
+      "title": "'We Must be Better' a Critical Vision for the Convergence of Software Engineering and Human-Computer Interaction in Generative AI-Driven Video Game Development.",
       "authors": [
         "Stefano Lambiase"
       ],
-      "venue": "CoG 2026 (Vision Paper)",
-      "doi": null,
+      "venue": "IEEE Conference on Computatonal Intelligence and Games, CIG",
+      "pages": "1-8",
+      "doi": "10.1109/CoG67430.2026.11778559",
       "dblp_url": null,
       "downloadLink": "/assets/papers/CoG_2026_WeMustBeBetter.pdf",
-      "note": "Accepted; to appear in the Proceedings of the IEEE Conference on Games (CoG) 2026. Accepted-version preprint; DOI to be added upon publication.",
+      "note": "Published in the Proceedings of the 2026 IEEE Conference on Games (CoG 2026), pp. 1-8. The download link is the accepted-version preprint. Title and venue as in Scopus (EID 2-s2.0-105059114014, source title with Scopus's spelling), at Stefano's request (2026-12-12).",
       "featured": true,
       "featuredNote": "My first vision paper and my first critical review. It is an honor to share it, since it describes the direction I want to devote myself to, fully in line with my mission of bringing software engineering, human-computer interaction, and game design together for video games."
     },
