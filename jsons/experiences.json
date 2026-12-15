@@ -7,6 +7,12 @@
       "description": "Assistant Professor at Aalborg University's Copenhagen campus. My research and teaching activities focus on software engineering and the human aspects of software development."
     },
     {
+      "title": "Triage Editor—SCICO",
+      "location": "Science of Computer Programming",
+      "date": "December, 2026 - Present",
+      "description": "I was invited by the incoming Editor-in-Chief of <a href='https://www.sciencedirect.com/journal/science-of-computer-programming'><strong>Science of Computer Programming</strong></a> (SCICO) to join, as <strong>Triage Editor</strong>, the new editorial team of the journal for a three-year term, from January 2027 to December 2029. As triage editor, I am the first filter for all new submissions, including Original Software Publications: I check them for formal issues, flag the ones that are likely out of scope, and, together with the Editor-in-Chief, route the promising ones to the right Associate Editor."
+    },
+    {
       "title": "Associate Editor—JSEP",
       "location": "Journal of Software: Evolution and Process",
       "date": "October, 2026 - Present",
