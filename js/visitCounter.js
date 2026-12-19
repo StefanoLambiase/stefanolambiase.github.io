@@ -17,50 +17,16 @@
 // count.v5.js is a fixed version of GoatCounter's script: the browser runs it
 // only if it matches the integrity hash.
 //
-// The "visits" badge in the footer shows the visits that the old counter
-// (hits.sh) counted until 19 December 2026, COUNTER.before, plus the visits
-// that GoatCounter has counted under "/" since then. GoatCounter gives this
-// number only when "Allow adding visitor counts on your website" is on in its
-// settings, and it updates it every few hours. GoatCounter counts a visitor
-// once in a few hours and leaves out bots, while hits.sh counted every page
-// load. When the number does not arrive (for example because of an ad
-// blocker), the badge stays hidden.
+// The "visits" badge in the footer is filled by js/footerFilling.js, a file
+// of its own: some blockers stop this file by its name, and the badge counts
+// nothing.
 (function () {
   const COUNTER = {
     host: 'stefanolambiase.github.io',
     endpoint: 'https://stefano7.goatcounter.com/count',
     script: 'https://gc.zgo.at/count.v5.js',
-    integrity: 'sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ',
-    visits: 'https://stefano7.goatcounter.com/counter/%2F.json',
-    before: 2021  // hits.sh total on 19 December 2026, read on hits.sh/stefanolambiase.github.io
+    integrity: 'sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ'
   };
-
-  // The badge in the footer, on every copy of the site: reading the number
-  // counts nothing.
-  function showVisits() {
-    const badge = document.getElementById('gccount');
-    if (!badge || !window.fetch) return;
-    fetch(COUNTER.visits)
-      .then(response => {
-        // Before the first visit is counted, GoatCounter answers 404 with a count of 0.
-        if (!response.ok && response.status !== 404) {
-          throw new Error('GoatCounter visitor count: ' + response.status);
-        }
-        return response.json();
-      })
-      .then(data => {
-        // GoatCounter writes the number with separators, such as "1,234".
-        const counted = parseInt(String(data.count).replace(/\D/g, ''), 10);
-        if (isNaN(counted)) throw new Error('GoatCounter visitor count: no number');
-        badge.querySelector('.visit-badge-value').textContent = (COUNTER.before + counted).toLocaleString('en-US');
-        badge.hidden = false;
-      })
-      .catch(() => {
-        // Nothing to do: no badge is better than a wrong number.
-      });
-  }
-
-  showVisits();
 
   if (window.location.hostname !== COUNTER.host) return;
 
