@@ -574,6 +574,30 @@
           display: none !important;
         }
       }
+      /* Visit count in the footer (js/visitCounter.js), drawn like the old
+         hits.sh badge: dark label, red number */
+      .visit-badge {
+        display: inline-flex;
+        border-radius: 3px;
+        overflow: hidden;
+        font-family: Verdana, Geneva, "DejaVu Sans", sans-serif;
+        font-size: 11px;
+        line-height: 20px;
+        color: #fff;
+        text-shadow: 0 1px 0 rgba(1, 1, 1, 0.3);
+        vertical-align: middle;
+      }
+      .visit-badge-label,
+      .visit-badge-value {
+        padding: 0 5px;
+        background-image: linear-gradient(rgba(187, 187, 187, 0.1), rgba(0, 0, 0, 0.1));
+      }
+      .visit-badge-label {
+        background-color: #2b2b2b;
+      }
+      .visit-badge-value {
+        background-color: #c0392b;
+      }
     </style>
 
   </head>
@@ -1400,8 +1424,13 @@
         <p class="small">
           This site is built with <a href="https://github.com/imgios/minimalist" target="_blank">minimalist</a>, a template built with 🖤 and <a href="https://getbootstrap.com/" target="_blank">bootstrap</a> by <a href="https://github.com/imgios">imgios</a>
         </p>
-        <p class="small">
-          <img src="https://hits.sh/stefanolambiase.github.io.svg?style=flat&label=visits&color=c0392b&labelColor=2b2b2b" alt="Visit counter" />
+        <!-- Note on the visit counter (GoatCounter), shown only on the published site by js/visitCounter.js -->
+        <p class="small" id="gcnote" hidden>
+          We count visits to this site with <a href="https://www.goatcounter.com" target="_blank">GoatCounter</a>, which uses no cookies and keeps no personal data.
+        </p>
+        <!-- Visit count, filled in by js/visitCounter.js: the visits counted by hits.sh until 19 December 2026 plus those counted by GoatCounter since then -->
+        <p class="small" id="gccount" hidden>
+          <span class="visit-badge"><span class="visit-badge-label">visits</span><span class="visit-badge-value"></span></span>
         </p>
       </div>
     </footer>
@@ -1432,6 +1461,8 @@
     <script src="js/tempNewsFilling.js"></script>
     <!-- "Latest news" panel in the bottom-right corner (content in jsons/news.json) -->
     <script src="js/newsOverlayFilling.js"></script>
+    <!-- Visit counter (GoatCounter), only on the published site -->
+    <script src="js/visitCounter.js"></script>
     <!-- PlumX metrics on the paper cards: defines the <plumx-widget> element
          that paperNewFilling.js puts in each card with a DOI -->
     <script src="https://plumx.elsevier.com/widget/plumx-widget.js" defer></script>
