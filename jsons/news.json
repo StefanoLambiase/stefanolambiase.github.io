@@ -4,6 +4,14 @@
   "title": "Latest news",
   "items": [
     {
+      "id": "2026-12-chase2027-requirements-changes",
+      "date": "December, 2026",
+      "icon": "fa-solid fa-file-lines",
+      "text": "My paper &ldquo;&lsquo;Here We Go Again...&rsquo; Differential Pathways to Coping with Requirements Changes in Video Game Development Teams&rdquo; has been accepted at CHASE 2027.",
+      "link": "/assets/papers/CHASE_2027_Here_We_Go_Again.pdf",
+      "linkText": "Read the preprint"
+    },
+    {
       "id": "2026-10-icse2027-bard",
       "date": "20 October, 2026",
       "icon": "fa-solid fa-file-lines",

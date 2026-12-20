@@ -1,0 +1,131 @@
+# Publishes the site on GitHub Pages, with the same Jekyll build that
+# "Deploy from a branch" (gh-page, root) used until December 2026, and adds
+# jsons/visits.json: a copy of the visit count that GoatCounter gives at
+# https://stefano7.goatcounter.com/counter/%2F.json. The "visits" badge in the
+# footer (js/footerFilling.js) shows this copy, so it appears also where a
+# blocker stops goatcounter.com, and counts up to GoatCounter's own number when
+# that arrives. The copy is not in the repository: only this workflow writes it.
+#
+# It publishes only if Settings > Pages > Build and deployment > Source is
+# "GitHub Actions".
+#
+# It runs at every push to gh-page, every six hours, and by hand (Actions >
+# Publish site > Run workflow). The runs every six hours publish only when
+# GoatCounter's number has changed. GitHub turns off the runs every six hours
+# after 60 days without pushes; "Enable workflow" in the Actions tab turns them
+# on again.
+name: Publish site
+
+on:
+  push:
+    branches: [gh-page]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One publication at a time; a running one is never stopped halfway.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.visits.outputs.publish }}
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v7
+
+      - name: Copy the visit count from GoatCounter
+        id: visits
+        shell: python3 {0}
+        env:
+          LIVE: https://stefano7.goatcounter.com/counter/%2F.json
+          PUBLISHED: https://stefanolambiase.github.io/jsons/visits.json
+          EVENT: ${{ github.event_name }}
+        run: |
+          import json, os, re, time, urllib.request
+
+          NOTE = ("Copy of the visit count that GoatCounter gives for / (" + os.environ["LIVE"] + "), "
+                  "written by .github/workflows/pages.yml when it publishes the site and read by "
+                  "js/footerFilling.js. It is not in the repository.")
+
+          def read(url):
+              request = urllib.request.Request(url, headers={"User-Agent": "github-actions"})
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return json.load(response)
+
+          def number(value):
+              # GoatCounter writes the number with separators, such as "1,234".
+              digits = re.sub(r"\D", "", str(value))
+              return int(digits) if digits else None
+
+          # The copy now on the published site, if any.
+          try:
+              old = read(os.environ["PUBLISHED"])
+              old_count = number(old.get("count"))
+          except Exception as error:
+              print("No copy on the published site:", error)
+              old, old_count = {}, None
+
+          # GoatCounter's number, which GoatCounter itself updates every few hours.
+          try:
+              new_count = number(read(os.environ["LIVE"]).get("count"))
+          except Exception as error:
+              print("::warning::GoatCounter did not give the visit count:", error)
+              new_count = None
+
+          if new_count is not None:
+              copy = {"note": NOTE, "count": new_count,
+                      "updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+          elif old_count is not None:
+              # Keep the copy that is already on the site.
+              copy = {"note": NOTE, "count": old_count, "updated": old.get("updated")}
+          else:
+              copy = None
+
+          if copy:
+              with open("jsons/visits.json", "w", encoding="utf-8") as f:
+                  json.dump(copy, f, indent=2, ensure_ascii=False)
+                  f.write("\n")
+
+          # A push or a run by hand always publishes; a run every six hours only
+          # when GoatCounter's number has changed.
+          publish = os.environ["EVENT"] != "schedule" or (new_count is not None and new_count != old_count)
+          print("Copy on the site:", old_count, "| GoatCounter:", new_count, "| written:",
+                copy and copy["count"], "| publish:", publish)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("publish=" + ("true" if publish else "false") + "\n")
+
+      - name: Set up Pages
+        if: steps.visits.outputs.publish == 'true'
+        uses: actions/configure-pages@v6
+
+      - name: Build the site with Jekyll, as "Deploy from a branch" did
+        if: steps.visits.outputs.publish == 'true'
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Upload the built site
+        if: steps.visits.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@v5
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish on GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
