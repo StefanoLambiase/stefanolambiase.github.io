@@ -4,7 +4,7 @@
   "dblp": "https://dblp.org/pid/274/3963",
   "google_scholar": "https://scholar.google.com/citations?user=2fHPEdkAAAAJ",
   "source": "DBLP (https://dblp.org/pid/274/3963), retrieved 2026-04-24; refreshed 2026-07-07",
-  "note": "Includes journal articles (j), conference/workshop papers (c), and selected arXiv preprints (p). DOIs cross-checked against DBLP and Crossref. Last refresh 2026-07-07. Preprints and to-appear entries checked against Crossref, DataCite and arXiv on 2026-10-26; six 2026 papers added from Crossref on the same day. CoG 2026 DOI added from Crossref on 2026-12-12. CHASE 2027 paper added on 2026-12-20 from its accepted-version preprint.",
+  "note": "Includes journal articles (j), conference/workshop papers (c), and selected arXiv preprints (p). DOIs cross-checked against DBLP and Crossref. Last refresh 2026-07-07. Preprints and to-appear entries checked against Crossref, DataCite and arXiv on 2026-10-26; six 2026 papers added from Crossref on the same day. CoG 2026 DOI added from Crossref on 2026-12-12. CHASE 2027 paper added on 2026-12-20 from its accepted-version preprint. Q-SE 2027 paper added on 2026-12-21 from its accepted-version preprint.",
   "publications": [
     {
       "dblp_key": null,
@@ -41,6 +41,22 @@
       "dblp_url": null,
       "downloadLink": "/assets/papers/CHASE_2027_Here_We_Go_Again.pdf",
       "note": "Accepted; to appear in the IEEE proceedings of the 20th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE 2027). Accepted-version preprint; DOI to be added upon publication. Online appendix: https://doi.org/10.6084/m9.figshare.32101096."
+    },
+    {
+      "dblp_key": null,
+      "type": "conference",
+      "year": 2027,
+      "title": "Does Quantum Test Case Optimization Hold Up in Video Games? A Replication of IGDec-QAOA.",
+      "authors": [
+        "Stefano Lambiase",
+        "Gennaro Francesco Coppola",
+        "Fabio Palomba"
+      ],
+      "venue": "Q-SE 2027",
+      "doi": null,
+      "dblp_url": null,
+      "downloadLink": "/assets/papers/QSE_2027_Quantum_TCO_Video_Games.pdf",
+      "note": "Accepted at the 8th International Workshop on Quantum Software Engineering (Q-SE 2027), co-located with ICSE 2027. Accepted-version preprint; DOI to be added upon publication. Replication package: https://doi.org/10.6084/m9.figshare.33534721."
     },
     {
       "dblp_key": null,

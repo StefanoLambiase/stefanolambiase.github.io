@@ -4,6 +4,14 @@
   "title": "Latest news",
   "items": [
     {
+      "id": "2026-12-qse2027-quantum-tco-video-games",
+      "date": "December, 2026",
+      "icon": "fa-solid fa-file-lines",
+      "text": "Our paper &ldquo;Does Quantum Test Case Optimization Hold Up in Video Games? A Replication of IGDec-QAOA&rdquo;, written with Gennaro Francesco Coppola and Fabio Palomba, has been accepted at the 8th International Workshop on Quantum Software Engineering (Q-SE 2027), co-located with ICSE 2027.",
+      "link": "/assets/papers/QSE_2027_Quantum_TCO_Video_Games.pdf",
+      "linkText": "Read the preprint"
+    },
+    {
       "id": "2026-12-chase2027-requirements-changes",
       "date": "December, 2026",
       "icon": "fa-solid fa-file-lines",
