@@ -38,6 +38,13 @@ fetch('jsons/papersNEW.json')
       return `<p class="card-text small mb-1 text-start"><span class="badge paper-award-badge"><em class="fa-solid fa-trophy" aria-hidden="true"></em> ${paper.award}</span>${note}</p>`;
     };
 
+    // Optional button to the paper's own website, set through the
+    // `websiteLink` field in the JSON (e.g. the site of the BARD theory).
+    const websiteHtml = (paper) => {
+      if (!paper.websiteLink) return '';
+      return `<a class="btn btn-info btn-sm" href="${paper.websiteLink}" target="_blank" rel="noopener noreferrer">Website</a>`;
+    };
+
     // PlumX metrics (the Plum Print) on the left of the buttons, for every
     // paper with a DOI. The <plumx-widget> element comes from the PlumX
     // script at the end of index.html and asks PlumX for the numbers at every
@@ -176,6 +183,7 @@ fetch('jsons/papersNEW.json')
               <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
                 <div class="paper-plumx">${plumxHtml(paper)}${citationHtml(paper)}</div>
                 <div class="d-flex gap-2 ms-auto">
+                  ${websiteHtml(paper)}
                   ${doiBtn}
                   ${scholarBtn}
                   ${downloadBtn}
@@ -303,6 +311,7 @@ fetch('jsons/papersNEW.json')
               <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
                 <div class="paper-plumx">${plumxHtml(paper)}${citationHtml(paper)}</div>
                 <div class="d-flex gap-2 ms-auto">
+                  ${websiteHtml(paper)}
                   ${doiBtn}
                   ${scholarBtn}
                   ${downloadBtn}

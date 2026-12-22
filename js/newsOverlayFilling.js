@@ -69,7 +69,12 @@
         const linkHtml = item.link
           ? `<a class="news-overlay-link" href="${item.link}" target="_blank" rel="noopener noreferrer">${item.linkText || 'Read more'} <em class="fa-solid fa-arrow-right" aria-hidden="true"></em></a>`
           : '';
-        return `<li class="news-overlay-item">${dateHtml}<div class="news-overlay-text">${iconHtml}<span>${item.text}</span></div>${linkHtml}</li>`;
+        // Optional link to the website of the work in the news, before the
+        // other one (`websiteLink`, the same field as in papersNEW.json).
+        const websiteHtml = item.websiteLink
+          ? `<a class="news-overlay-link me-3" href="${item.websiteLink}" target="_blank" rel="noopener noreferrer">Visit the website <em class="fa-solid fa-arrow-right" aria-hidden="true"></em></a>`
+          : '';
+        return `<li class="news-overlay-item">${dateHtml}<div class="news-overlay-text">${iconHtml}<span>${item.text}</span></div>${websiteHtml}${linkHtml}</li>`;
       }).join('');
 
       const np = data.nowPlaying;
