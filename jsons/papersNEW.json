@@ -4,7 +4,7 @@
   "dblp": "https://dblp.org/pid/274/3963",
   "google_scholar": "https://scholar.google.com/citations?user=2fHPEdkAAAAJ",
   "source": "DBLP (https://dblp.org/pid/274/3963), retrieved 2026-04-24; refreshed 2026-07-07",
-  "note": "Includes journal articles (j), conference/workshop papers (c), and selected arXiv preprints (p). DOIs cross-checked against DBLP and Crossref. Last refresh 2026-07-07. Preprints and to-appear entries checked against Crossref, DataCite and arXiv on 2026-10-26; six 2026 papers added from Crossref on the same day. CoG 2026 DOI added from Crossref on 2026-12-12. CHASE 2027 paper added on 2026-12-20 from its accepted-version preprint. Q-SE 2027 paper added on 2026-12-21 from its accepted-version preprint.",
+  "note": "Includes journal articles (j), conference/workshop papers (c), and selected arXiv preprints (p). DOIs cross-checked against DBLP and Crossref. Last refresh 2026-07-07. Preprints and to-appear entries checked against Crossref, DataCite and arXiv on 2026-10-26; six 2026 papers added from Crossref on the same day. CoG 2026 DOI added from Crossref on 2026-12-12. CHASE 2027 paper added on 2026-12-20 from its accepted-version preprint. Q-SE 2027 paper added on 2026-12-21 from its accepted-version preprint. On 2026-12-27, from VBN, IEEE Xplore and DBLP: ICSME 2026, TSE and TOSEM entries completed, Guidelines moved from preprint to its published version, SEAA 2023 (C4SE) and iMeta 2025 papers added.",
   "publications": [
     {
       "dblp_key": null,
@@ -80,6 +80,31 @@
       "note": "Metadata from Crossref (2026-10-26). Volume 243, January 2027."
     },
     {
+      "dblp_key": "journals/ese/BaltesAABCBCEFFFHTKLRLM27",
+      "type": "journal",
+      "year": 2027,
+      "title": "Guidelines for empirical studies in software engineering involving large language models.",
+      "authors": [
+        "Sebastian Baltes",
+        "Florian Angermeir",
+        "Chetan Arora",
+        "...",
+        "Stefano Lambiase",
+        "Daniel Russo",
+        "...",
+        "Stefan Wagner"
+      ],
+      "venue": "Empirical Software Engineering",
+      "volume": "32",
+      "number": "2",
+      "pages": "64",
+      "doi": "10.1007/s10664-026-10922-3",
+      "dblp_url": "https://dblp.org/rec/journals/ese/BaltesAABCBCEFFFHTKLRLM27",
+      "downloadLink": null,
+      "websiteLink": "https://llm-guidelines.org/",
+      "note": "22 co-authors—see the DOI for the full list. Published version of arXiv:2508.15503 (open access, CC BY 4.0). Metadata from VBN (2026-12-27); issue 2 as in VBN, while DBLP has issue 1."
+    },
+    {
       "dblp_key": null,
       "type": "conference",
       "year": 2026,
@@ -97,7 +122,7 @@
       "featuredNote": "My first vision paper and my first critical review. It is an honor to share it, since it describes the direction I want to devote myself to, fully in line with my mission of bringing software engineering, human-computer interaction, and game design together for video games."
     },
     {
-      "dblp_key": null,
+      "dblp_key": "conf/icsm/AlfieriDLLP26",
       "type": "conference",
       "year": 2026,
       "title": "Q-Spire: Quantum Code Smell Detection and LLM-Assisted Remediation in VS Code.",
@@ -109,13 +134,14 @@
         "Fabio Palomba"
       ],
       "venue": "ICSME 2026 (Tool Demo)",
-      "doi": null,
-      "dblp_url": null,
+      "pages": "732-736",
+      "doi": "10.1109/ICSME67971.2026.00076",
+      "dblp_url": "https://dblp.org/rec/conf/icsm/AlfieriDLLP26",
       "downloadLink": "/assets/papers/ICSME_2026_ToolDemo_QSpire.pdf",
-      "note": "Accepted; to appear in the Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME) 2026. Accepted-version preprint; DOI to be added upon publication."
+      "note": "Published in the Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME) 2026. DOI and pages from IEEE Xplore (2026-12-27). The local PDF is the accepted-version preprint."
     },
     {
-      "dblp_key": null,
+      "dblp_key": "conf/icsm/CicalesePLIHSP26",
       "type": "conference",
       "year": 2026,
       "title": "The Language of Security: How Prompt Syntax Shapes Secure Code Generation in Open LLMs.",
@@ -129,13 +155,14 @@
         "Fabio Palomba"
       ],
       "venue": "ICSME 2026",
-      "doi": null,
-      "dblp_url": null,
+      "pages": "72-83",
+      "doi": "10.1109/ICSME67971.2026.00016",
+      "dblp_url": "https://dblp.org/rec/conf/icsm/CicalesePLIHSP26",
       "downloadLink": null,
-      "note": "Accepted; to appear in the Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME) 2026, Research Papers Track. DOI to be added upon publication."
+      "note": "Published in the Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME) 2026, Research Papers Track. DOI and pages from IEEE Xplore (2026-12-27)."
     },
     {
-      "dblp_key": null,
+      "dblp_key": "conf/icsm/TodiscoPLP26",
       "type": "conference",
       "year": 2026,
       "title": "TARS: A Theory-of-Mind Agent for Personalized In-IDE Code Comprehension.",
@@ -146,10 +173,11 @@
         "Fabio Palomba"
       ],
       "venue": "ICSME 2026 (Tool Demo)",
-      "doi": null,
-      "dblp_url": null,
+      "pages": "715-720",
+      "doi": "10.1109/ICSME67971.2026.00073",
+      "dblp_url": "https://dblp.org/rec/conf/icsm/TodiscoPLP26",
       "downloadLink": null,
-      "note": "Accepted; to appear in the Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME) 2026. DOI to be added upon publication."
+      "note": "Published in the Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME) 2026. DOI and pages from IEEE Xplore (2026-12-27)."
     },
     {
       "dblp_key": null,
@@ -208,7 +236,7 @@
       "downloadLink": null
     },
     {
-      "dblp_key": null,
+      "dblp_key": "journals/tosem/MartinoLPHFP26",
       "type": "journal",
       "year": 2026,
       "title": "Sustainability of Machine Learning-Enabled Systems: The Machine Learning Practitioner's Perspective.",
@@ -223,11 +251,11 @@
       "venue": "ACM Transactions on Software Engineering and Methodology",
       "volume": "35",
       "number": "7",
-      "pages": "1-41",
+      "pages": "192:1-192:41",
       "doi": "10.1145/3777553",
-      "dblp_url": null,
+      "dblp_url": "https://dblp.org/rec/journals/tosem/MartinoLPHFP26",
       "downloadLink": null,
-      "note": "Metadata from Crossref (2026-10-26)."
+      "note": "Metadata from Crossref (2026-10-26); article number from DBLP and VBN (2026-12-27)."
     },
     {
       "dblp_key": null,
@@ -293,7 +321,7 @@
       "note": "Published version of the arXiv preprint 2504.02553 (first titled \"Exploring Individual Factors in the Adoption of LLMs for Specific Software Engineering Tasks\"). Volume 200, December 2026."
     },
     {
-      "dblp_key": null,
+      "dblp_key": "journals/tse/PortaLPFRRP26",
       "type": "journal",
       "year": 2026,
       "title": "Understanding Prompt Quality and Its Relation to LLM-based Code Generation.",
@@ -307,13 +335,13 @@
         "Fabio Palomba"
       ],
       "venue": "IEEE Transactions on Software Engineering",
-      "volume": null,
-      "number": null,
-      "pages": null,
+      "volume": "52",
+      "number": "11",
+      "pages": "3446-3465",
       "doi": "10.1109/TSE.2026.3719766",
-      "dblp_url": null,
+      "dblp_url": "https://dblp.org/rec/journals/tse/PortaLPFRRP26",
       "downloadLink": null,
-      "note": "Metadata from Crossref (2026-10-26). Early access; volume, issue and pages to be added."
+      "note": "Metadata from Crossref (2026-10-26); volume, issue and pages from IEEE Xplore (2026-12-27). November 2026, open access."
     },
     {
       "dblp_key": "conf/saner/PortaVASLCP26",
@@ -372,27 +400,6 @@
       "dblp_url": null,
       "downloadLink": null,
       "note": "Metadata from Crossref (2026-10-26). Software Engineering and Advanced Applications (SEAA 2026), Lecture Notes in Computer Science."
-    },
-    {
-      "dblp_key": "journals/corr/abs-2508-15503",
-      "type": "preprint",
-      "year": 2025,
-      "title": "Guidelines for Empirical Studies in Software Engineering involving Large Language Models.",
-      "authors": [
-        "Sebastian Baltes",
-        "Florian Angermeir",
-        "Chetan Arora",
-        "...",
-        "Stefano Lambiase",
-        "Daniel Russo",
-        "...",
-        "Stefan Wagner"
-      ],
-      "note": "22 co-authors—see arXiv for the full list. Preprint (also on the AIware 2025 arXiv track); accepted in Empirical Software Engineering (arXiv v8, September 2026); published version not yet available on 2026-10-26.",
-      "venue": "arXiv preprint arXiv:2508.15503",
-      "doi": "10.48550/arXiv.2508.15503",
-      "dblp_url": "https://dblp.org/rec/journals/corr/abs-2508-15503",
-      "downloadLink": null
     },
     {
       "dblp_key": null,
@@ -504,6 +511,25 @@
       "downloadLink": "/assets/papers/CSUR_2024_BotMLR.pdf",
       "featured": true,
       "featuredNote": "My first literature review. It taught me the discipline of studying before writing, and how much I love that part of academic life."
+    },
+    {
+      "dblp_key": "conf/imeta/PentangeloTLKEP25",
+      "type": "conference",
+      "year": 2025,
+      "title": "Privacy-Aware 3D Reconstruction and Obfuscation in the Metaverse.",
+      "authors": [
+        "Viviana Pentangelo",
+        "Salam Tabet",
+        "Stefano Lambiase",
+        "Ayman Kayssi",
+        "Imad H. Elhajj",
+        "Fabio Palomba"
+      ],
+      "venue": "iMeta 2025",
+      "pages": "16-22",
+      "doi": "10.1109/iMETA66706.2025.11306715",
+      "dblp_url": "https://dblp.org/rec/conf/imeta/PentangeloTLKEP25",
+      "downloadLink": null
     },
     {
       "dblp_key": "journals/softx/PentangeloTLGP25",
@@ -765,6 +791,23 @@
       "doi": "10.1145/3639474.3640085",
       "dblp_url": "https://dblp.org/rec/conf/icse/AnnunziataLPF24",
       "downloadLink": "/assets/papers/ICSE_SEET_2024_SERGE.pdf"
+    },
+    {
+      "dblp_key": "conf/euromicro/VitoLPF23",
+      "type": "conference",
+      "year": 2023,
+      "title": "Meet C4SE: Your New Collaborator for Software Engineering Tasks.",
+      "authors": [
+        "Gabriele De Vito",
+        "Stefano Lambiase",
+        "Fabio Palomba",
+        "Filomena Ferrucci"
+      ],
+      "venue": "SEAA 2023",
+      "pages": "235-238",
+      "doi": "10.1109/SEAA60479.2023.00044",
+      "dblp_url": "https://dblp.org/rec/conf/euromicro/VitoLPF23",
+      "downloadLink": null
     },
     {
       "dblp_key": "journals/softx/AmatoCCCDMPTRVAVCGLPSFP23",

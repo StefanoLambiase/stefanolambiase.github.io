@@ -328,6 +328,15 @@
         text-align: left;
       }
 
+      /* Long section title (Projects tab): on a phone the text gets smaller
+         instead of wrapping, because the line behind the titles
+         (text-inside-line) is made for a single line of text. */
+      @media (max-width: 575.98px) {
+        h3.text-inside-line.long-title {
+          font-size: min(4.7vw, calc(1.3rem + 0.6vw));
+        }
+      }
+
       /* Role badge in the Peer Review table (Academic Service tab), e.g.
          "Distinguished Reviewer" next to a journal. Set through the optional
          "role" field in jsons/peerReview.json. Same red accent as the
@@ -1058,6 +1067,58 @@
                   </p>
                   <p class="card-text">
                     <small class="text-muted"><em>My role:</em> co-authored publications.</small>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="w-100"></div>
+          </div>
+
+          <!-- ./community-projects -->
+          <div class="row justify-content-lg-center mt-5">
+            <div class="col-lg-8">
+              <h3 class="text-inside-line long-title text-center"><span>Academic Projects for the community</span></h3>
+              <p class="text-center text-muted mt-3 mb-4">
+                Research that my co-authors and I share as open resources for researchers and practitioners, each with its own website.
+              </p>
+            </div>
+          </div>
+          <div class="row justify-content-lg-center">
+
+            <!-- ./project - BARD -->
+            <div class="col-lg-8 pb-3">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">BARD</h4>
+                  <h6 class="card-subtitle mb-2 text-muted">Behavioral Agent Requirement Discovery</h6>
+                  <p class="card-text">
+                    A process theory of requirements engineering for generative AI agents, built from 36 interviews with practitioners. It explains how teams discover requirements along the way, through a recurring cycle of four activities: they scope the need, build the agent, observe its behavior, and revise what they ask for. The website presents the theory as a map for managers, client companies, and engineers. The paper will appear in the research track of ICSE 2027.
+                  </p>
+                  <p class="card-text">
+                    <small class="text-muted"><em>My role:</em> co-author of the theory.</small>
+                  </p>
+                  <p class="card-text mb-0">
+                    <small><a href="https://stefanolambiase.github.io/bard-theory-site/" target="_blank" rel="noopener">Project website</a></small>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="w-100"></div>
+
+            <!-- ./project - LLM GUIDELINES FOR SE -->
+            <div class="col-lg-8 pb-3">
+              <div class="card">
+                <div class="card-body">
+                  <h4 class="card-title">LLM Guidelines for SE</h4>
+                  <h6 class="card-subtitle mb-2 text-muted">Guidelines for Empirical Studies in Software Engineering involving Large Language Models</h6>
+                  <p class="card-text">
+                    Community guidelines for designing and reporting software engineering studies that involve large language models (LLMs), written by a group of 22 researchers. They include a taxonomy of seven study types, eight guidelines, and a reporting checklist. The website is a living resource, open to feedback and changes from the community. The paper is published in Empirical Software Engineering.
+                  </p>
+                  <p class="card-text">
+                    <small class="text-muted"><em>My role:</em> contributor and co-author. The project is coordinated by Sebastian Baltes (Heidelberg University) and Stefan Wagner (Technical University of Munich).</small>
+                  </p>
+                  <p class="card-text mb-0">
+                    <small><a href="https://llm-guidelines.org/" target="_blank" rel="noopener">Project website</a></small>
                   </p>
                 </div>
               </div>
