@@ -23,6 +23,9 @@
     <!-- Academicons: provides the Scopus icon, which Font Awesome does not ship -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
 
+    <!-- Fonts of the "Our Values" section (About me tab) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,600&amp;family=Comic+Neue:wght@700&amp;family=Dela+Gothic+One&amp;display=swap">
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/images/cat.jpg">
 
@@ -607,6 +610,180 @@
       .visit-badge-value {
         background-color: #c0392b;
       }
+      /* "Our Values" in the About me tab (js/valuesFilling.js): a comic page,
+         the same in the light and in the dark theme. On phones the panels
+         follow one another; from 768px they have the places of the A3 poster:
+         --x, --y, --w, --h, and --caption are its measures, one --u each. */
+      .values-comic,
+      .value-references {
+        --ink: #17171f;
+        max-width: 480px;
+        margin: 0 auto;
+        color: var(--ink);
+        font-family: 'Archivo', Arial, sans-serif;
+        font-weight: 500;
+        line-height: 1.32;
+        text-align: left;
+      }
+      .value-responsibility { --color: #ffcb3d; --x: 0; --y: 0; --w: 458; --h: 319; --caption: 304; }
+      .value-clarity-trust-and-care { --color: #d5ecf7; --x: 424; --y: 0; --w: 611; --h: 319; --caption: 444; }
+      .value-gratitude { --color: #ffd9d2; --x: 0; --y: 335; --w: 334; --h: 313; --caption: 334; }
+      .value-help { --color: #ffffff; --x: 350.5; --y: 335; --w: 334; --h: 313; --caption: 334; }
+      .value-protection { --color: #4fb0dc; --x: 701; --y: 335; --w: 334; --h: 313; --caption: 334; }
+      .value-courage { --color: #f75f4a; --x: 0; --y: 664; --w: 1035; --h: 317; --caption: 564; }
+      .value-a-better-world { --color: #d5ecf7; --x: 0; --y: 997; --w: 618; --h: 314; --caption: 304; }
+      .value-happiness { --color: #ffcb3d; --x: 584; --y: 997; --w: 451; --h: 314; --caption: 334; }
+      .value-references.value-a-better-world { --color: #8fd8b9; }
+      .value-title {
+        margin: 0;
+        font-family: 'Dela Gothic One', 'Arial Black', sans-serif;
+        font-size: 1.35rem;
+        font-weight: 400;
+        line-height: 1.1;
+      }
+      .value-panel {
+        margin-bottom: 14px;
+        border: 3px solid var(--ink);
+        background-color: var(--color);
+      }
+      .value-panel img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .value-caption {
+        padding: 12px 14px;
+        border-bottom: 3px solid var(--ink);
+        background-color: #ffffff;
+      }
+      .value-caption p {
+        margin: 5px 0 0;
+        color: inherit;
+        text-wrap: pretty;
+      }
+      .value-references {
+        margin-bottom: 10px;
+        border: 3px solid var(--ink);
+        background-color: #ffffff;
+      }
+      .value-references .value-title {
+        padding: 10px 14px;
+        border-bottom: 3px solid var(--ink);
+        background-color: var(--color);
+        font-size: 1.05rem;
+      }
+      .value-reference {
+        margin: 0;
+        padding: 12px 14px;
+      }
+      .value-reference + .value-reference {
+        border-top: 2px solid var(--ink);
+      }
+      .value-reference blockquote {
+        margin: 0;
+        font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+      .value-reference figcaption {
+        margin-top: 8px;
+        font-size: 0.875rem;
+      }
+      .value-reference span {
+        color: inherit;
+      }
+      .value-source {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 6px;
+      }
+      .value-source img {
+        flex: none;
+        width: 44px;
+        height: 36px;
+        object-fit: contain;
+      }
+      @media (min-width: 768px) {
+        .values-comic {
+          --u: 0.67px;
+          position: relative;
+          width: calc(1035 * var(--u));
+          max-width: none;
+          height: calc(1311 * var(--u));
+        }
+        .value-panel {
+          position: absolute;
+          left: calc(var(--x) * var(--u));
+          top: calc(var(--y) * var(--u));
+          width: calc(var(--w) * var(--u));
+          height: calc(var(--h) * var(--u));
+          margin: 0;
+          border: 0;
+          background: none;
+        }
+        .value-panel img {
+          height: 100%;
+        }
+        .value-caption {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: calc(var(--caption) * var(--u));
+          padding: calc(14 * var(--u)) calc(18 * var(--u)) calc(16 * var(--u));
+          border: calc(4 * var(--u)) solid var(--ink);
+          font-size: calc(20 * var(--u));
+        }
+        .value-clarity-trust-and-care .value-caption,
+        .value-happiness .value-caption {
+          left: auto;
+          right: 0;
+        }
+        .value-caption .value-title {
+          font-size: calc(29 * var(--u));
+        }
+        .value-caption p {
+          margin-top: calc(7 * var(--u));
+        }
+        .value-references {
+          display: grid;
+          grid-template-columns: 11.25rem 1fr;
+          max-width: 694px;
+        }
+        .value-references .value-title {
+          border-right: 3px solid var(--ink);
+          border-bottom: 0;
+        }
+        .value-reference {
+          display: grid;
+          grid-template-columns: 1fr 15rem;
+          gap: 16px;
+          align-items: center;
+        }
+        .value-reference figcaption {
+          margin-top: 0;
+        }
+      }
+      @media (min-width: 992px) {
+        .values-comic {
+          --u: 0.83px;
+        }
+        .value-references {
+          max-width: 859px;
+        }
+        .value-reference {
+          grid-template-columns: 1fr 20rem;
+        }
+        .value-reference figcaption {
+          display: grid;
+          grid-template-columns: 7.5rem 1fr;
+          gap: 16px;
+          align-items: center;
+        }
+        .value-source {
+          margin-top: 0;
+        }
+      }
     </style>
 
   </head>
@@ -776,6 +953,19 @@
                     <div class="col text-end"><span>Résumé</span></div>	
                     <div class="col text-start"><span class="text-muted"><a class="text-muted" href="/assets/downloads/StefanoCV.pdf" download>download</a></span></div>	
                   </div>
+                </div>
+              </div>
+
+              <div style="margin-top: 70px;">
+                <!-- Our Values -->
+                <h3 class="text-inside-line text-center"><span>Our Values</span></h3>
+                <p class="text-center text-muted mb-4" style="margin-top: 40px;">
+                  The principles that I believe are important to follow if we work together. All of them shape how we do research.
+                </p>
+                <div id="values-container">
+
+                  <!-- The panel is populated using a JSON -->
+
                 </div>
               </div>
 
@@ -1510,6 +1700,7 @@
     <script src="js/switchBio.js"></script>
     <!-- JavaScript for experience filling -->
     <script src="js/experienceFilling.js"></script>
+    <script src="js/valuesFilling.js"></script>
     <script src="js/committeeFilling.js"></script>
     <script src="js/peerReviewFilling.js"></script>
     <script src="js/paperFilling.js"></script>

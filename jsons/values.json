@@ -1,0 +1,148 @@
+{
+  "values": [
+    {
+      "id": "responsibility",
+      "title": "Responsibility",
+      "text": "Those at the top look after the future of the others.",
+      "imageAlt": "Stefano holds up a board with four people on it and says: “I am a professor” means I have responsibilities.",
+      "references": [
+        {
+          "quote": "It is the job of those at the top to guarantee the future of the others.",
+          "who": "Endeavor, remembering a talk with All Might",
+          "work": "My Hero Academia",
+          "details": "Season 5, episode 2<br>Anime, 2021 (my&nbsp;translation)",
+          "icon": "tv"
+        }
+      ]
+    },
+    {
+      "id": "clarity-trust-and-care",
+      "title": "Clarity, trust, and care",
+      "text": "You already put enough pressure on yourself. What I owe you is clarity, trust, and attention when you are carrying too much.",
+      "imageAlt": "A person holds up a tall pile of boxes: teaching, paper, review, thesis, and two deadlines. Stefano has taken one box from them, Reviewer 2, and a signpost shows what comes first and what comes later.",
+      "references": [
+        {
+          "quote": "Your best people rarely need more pressure. They’re already putting pressure on themselves. What they need is clarity. Trust. And a leader who notices when they’re carrying too much.",
+          "who": "A senior manager",
+          "details": "LinkedIn post, author&nbsp;unknown",
+          "icon": "post"
+        },
+        {
+          "quote": "A good king is one who is trusted by his people—and one who deserves that trust.",
+          "who": "Tindwyl",
+          "work": "The Well of Ascension",
+          "details": "Book by Brandon Sanderson, 2007",
+          "icon": "book-green"
+        }
+      ]
+    },
+    {
+      "id": "gratitude",
+      "title": "Gratitude",
+      "text": "We say thank you, and we mean&nbsp;it.",
+      "imageAlt": "Three people say thank you, each in a different language: Grazie! Thank you! Tak!",
+      "references": [
+        {
+          "quote": "We must show true gratitude.",
+          "who": "Me",
+          "details": "My own notes",
+          "icon": "notes"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "title": "Help",
+      "text": "When somebody is sad or in&nbsp;difficulty, we&nbsp;help.",
+      "imageAlt": "Somebody is at the bottom of a hole, with both arms up. Stefano and a colleague have put a ladder in it to help them out.",
+      "references": [
+        {
+          "quote": "We must help those who are in difficulty.",
+          "who": "Me",
+          "details": "My own notes",
+          "icon": "notes"
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "title": "Protection",
+      "text": "Whoever is strong has the duty to protect the others.",
+      "imageAlt": "Stefano holds a large umbrella over three smaller people while it rains.",
+      "references": [
+        {
+          "quote": "When you love something, you protect it. It is the most natural thing in the world.",
+          "who": "Gilgamesh, quoted by Thena",
+          "work": "Eternals",
+          "details": "Film, 2021",
+          "icon": "film-purple"
+        }
+      ]
+    },
+    {
+      "id": "courage",
+      "title": "Courage",
+      "text": "We do not just watch, and we do not act recklessly. We face what is wrong, with judgment. If nobody else has the courage to do what is right, we do it, and we answer for it. Inaction is the origin of suffering and the main cause of the lack of empathy.",
+      "imageAlt": "A row of gray people only watches, while three people walk forward. The first one says: Somebody has to start. Somebody has to step forward and do what is right, because it is right. If nobody starts, then others cannot follow. These are the words of Lirin in The Way of Kings, by Brandon Sanderson.",
+      "references": [
+        {
+          "quote": "Somebody has to start. Somebody has to step forward and do what is right, because it is right. If nobody starts, then others cannot follow.",
+          "who": "Lirin",
+          "work": "The Way of Kings",
+          "details": "Book by Brandon Sanderson, 2010",
+          "icon": "book-blue"
+        },
+        {
+          "quote": "Even if the whole world is telling you to move, it is your duty to plant yourself like a tree, look them in the eye, and say, ‘No, you move.’",
+          "who": "Peggy Carter, quoted by Sharon Carter",
+          "work": "Captain America: Civil War",
+          "details": "Film, 2016",
+          "icon": "film-blue"
+        },
+        {
+          "quote": "Sometimes standing against evil is more important than defeating it. The greatest heroes stand because it is right to do so, not because they believe they will walk away with their lives.",
+          "who": "N. D. Wilson",
+          "work": "Dandelion Fire",
+          "details": "Book, 2009",
+          "icon": "book-yellow"
+        },
+        {
+          "quote": "Inaction is the most harmful and insidious disease of this planet.",
+          "who": "Me",
+          "details": "My own notes",
+          "icon": "notes"
+        }
+      ]
+    },
+    {
+      "id": "a-better-world",
+      "title": "A better world",
+      "text": "We do research to make the world a better place.",
+      "imageAlt": "Five people on a green planet, where Stefano waters a large sprout. A balloon says: Being smart will count for nothing if you don’t make the world better. These are the words of Elisabet Sobeck’s mother in Horizon Zero Dawn.",
+      "references": [
+        {
+          "quote": "Being smart will count for nothing if you don’t make the world better.",
+          "who": "Elisabet Sobeck’s mother",
+          "work": "Horizon Zero Dawn",
+          "details": "Video game, 2017",
+          "icon": "game"
+        }
+      ]
+    },
+    {
+      "id": "happiness",
+      "title": "Happiness",
+      "text": "Making others happy is the noblest art, and we practice it.",
+      "imageAlt": "Eleven happy people, Stefano in the middle, celebrate under colorful confetti.",
+      "references": [
+        {
+          "quote": "The noblest art is that of making others happy.",
+          "who": "P. T. Barnum (attributed)",
+          "work": "The Greatest Showman",
+          "details": "Film, 2017",
+          "icon": "film-red"
+        }
+      ]
+    }
+  ]
+}
