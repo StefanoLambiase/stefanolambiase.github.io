@@ -3,8 +3,8 @@
     {
       "id": "responsibility",
       "title": "Responsibility",
-      "text": "Those at the top look after the future of the others.",
-      "imageAlt": "Stefano holds up a board with four people on it and says: “I am a professor” means I have responsibilities.",
+      "text": "Whoever is strong has the duty to protect the others and their&nbsp;future.",
+      "imageAlt": "Stefano holds a large umbrella over three other people while it rains, and says: “I am a professor” means I have responsibilities.",
       "references": [
         {
           "quote": "It is the job of those at the top to guarantee the future of the others.",
@@ -12,6 +12,13 @@
           "work": "My Hero Academia",
           "details": "Season 5, episode 2<br>Anime, 2021 (my&nbsp;translation)",
           "icon": "tv"
+        },
+        {
+          "quote": "When you love something, you protect it. It is the most natural thing in the world.",
+          "who": "Gilgamesh, quoted by Thena",
+          "work": "Eternals",
+          "details": "Film, 2021",
+          "icon": "film-purple"
         }
       ]
     },
@@ -65,25 +72,25 @@
       ]
     },
     {
-      "id": "protection",
-      "title": "Protection",
-      "text": "Whoever is strong has the duty to protect the others.",
-      "imageAlt": "Stefano holds a large umbrella over three smaller people while it rains.",
+      "id": "moving-forward",
+      "title": "Moving forward",
+      "text": "We admit when we are wrong, and&nbsp;we&nbsp;always try to&nbsp;improve.",
+      "imageAlt": "Stefano walks up four steps, v1 to v4, and the next one, v5, goes on outside the panel. He says: The most important step a person can take is always the next one. These are the words of Dalinar in Oathbringer.",
       "references": [
         {
-          "quote": "When you love something, you protect it. It is the most natural thing in the world.",
-          "who": "Gilgamesh, quoted by Thena",
-          "work": "Eternals",
-          "details": "Film, 2021",
-          "icon": "film-purple"
+          "quote": "The most important step a person can take is always the next one.",
+          "who": "Dalinar",
+          "work": "Oathbringer",
+          "details": "Book by Brandon Sanderson, 2017",
+          "icon": "book-red"
         }
       ]
     },
     {
       "id": "courage",
       "title": "Courage",
-      "text": "We do not just watch, and we do not act recklessly. We face what is wrong, with judgment. If nobody else has the courage to do what is right, we do it, and we answer for it. Inaction is the origin of suffering and the main cause of the lack of empathy.",
-      "imageAlt": "A row of gray people only watches, while three people walk forward. The first one says: Somebody has to start. Somebody has to step forward and do what is right, because it is right. If nobody starts, then others cannot follow. These are the words of Lirin in The Way of Kings, by Brandon Sanderson.",
+      "text": "We do not just watch, and we do not act recklessly. We face what is wrong, with judgment. If nobody else has the courage to do what is right, we do it, and we answer for it. Inaction is the origin of suffering and the main symptom of a lack of empathy.",
+      "imageAlt": "A row of gray people only watches, while three people walk forward. Stefano, the one in the middle, says: Somebody has to start. Somebody has to step forward and do what is right, because it is right. If nobody starts, then others cannot follow. These are the words of Lirin in The Way of Kings.",
       "references": [
         {
           "quote": "Somebody has to start. Somebody has to step forward and do what is right, because it is right. If nobody starts, then others cannot follow.",
@@ -117,7 +124,7 @@
     {
       "id": "a-better-world",
       "title": "A better world",
-      "text": "We do research to make the world a better place.",
+      "text": "We do research to make the world a better place for&nbsp;those&nbsp;who&nbsp;come&nbsp;after.",
       "imageAlt": "Five people on a green planet, where Stefano waters a large sprout. A balloon says: Being smart will count for nothing if you don’t make the world better. These are the words of Elisabet Sobeck’s mother in Horizon Zero Dawn.",
       "references": [
         {
@@ -125,6 +132,13 @@
           "who": "Elisabet Sobeck’s mother",
           "work": "Horizon Zero Dawn",
           "details": "Video game, 2017",
+          "icon": "game"
+        },
+        {
+          "quote": "For those who come after.",
+          "who": "Gustave and the other Expeditioners",
+          "work": "Clair Obscur: Expedition&nbsp;33",
+          "details": "Video game, 2025",
           "icon": "game"
         }
       ]
